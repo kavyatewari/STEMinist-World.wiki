@@ -71,24 +71,24 @@ Girls will begin to feel inspired, accepted, and confident that yes, I (and we) 
 # MVP Milestones
 
 Week 1:
-- Make wireframe design (2 days)
-- Make basic layout on Xcode (Tab Bar Controller, use Makestagram tutorial to be super efficient) (1 day)
-- Develop content for each tab -- carry over into weekend (1 day for each)
+[] Make wireframe design (2 days)
+[x] Make basic layout on Xcode (Tab Bar Controller, use Makestagram tutorial to be super efficient) (1 day)
+[] Develop content for each tab -- carry over into weekend (1 day for each) 
 
 Week 2:
-- Adjust content for Science Tab as needed
-- Implement it in code
+[] Adjust content for Science Tab as needed
+[] Implement it in code
 
 Week 3:
-- Adjust content for Tech Tab as needed
-- Implement it in code
+[] Adjust content for Tech Tab as needed
+[] Implement it in code
 
 Week 4:
-- Adjust content for Engineering Tab as needed
-- Implement it in code
+[] Adjust content for Engineering Tab as needed
+[] Implement it in code
 
 Week 5:
-- Adjust content for Math Tab as needed
-- Implement it in code
+[] Adjust content for Math Tab as needed
+[] Implement it in code
 
 **Work through weekends as need be
