@@ -72,8 +72,8 @@ Girls will begin to feel inspired, accepted, and confident that yes, I (and we) 
 
 Week 1:
 - Make wireframe design (2 days)
-- Make basic layout on Xcode (Tab Bar Controller, use Makestagram tutorial to be super efficient) (1 day)
-- Develop content for each tab -- carry over into weekend (1 day for each) 
+- Make basic layout on Xcode (Tab Bar Controller, use Makestagram tutorial to be super efficient) (1 day) [DONE]
+- Develop content for each tab -- carry over into weekend (1 day for each) [Good start]
 
 Week 2:
 - Adjust content for Science Tab as needed
@@ -92,3 +92,10 @@ Week 5:
 - Implement it in code
 
 **Work through weekends as need be
+
+7/10 Meeting Notes
+- Goal should be to limit the amount of text (use images, audio, animations, creative way to present info!)
+- Maybe have 2 dif levels, given wide age range (type of interactions of 6 year olds with the app would be much more different than those of 11 year olds)
+- 2048 Open source exists, maybe do matching game to keep users engaged with info and wanting to keep coming back to the app 
+
+
