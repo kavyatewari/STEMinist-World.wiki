@@ -78,6 +78,7 @@ Week 1:
 Week 2:
 - Adjust content for Science Tab as needed
 - Implement it in code
+- add photo upload/selfie taking section
 
 Week 3:
 - Adjust content for Tech Tab as needed
