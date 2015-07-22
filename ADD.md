@@ -99,4 +99,4 @@ Week 5:
 - Maybe have 2 dif levels, given wide age range (type of interactions of 6 year olds with the app would be much more different than those of 11 year olds)
 - 2048 Open source exists, maybe do matching game to keep users engaged with info and wanting to keep coming back to the app 
 
-
+7/22 Meeting Notes
